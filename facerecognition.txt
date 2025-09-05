@@ -1,0 +1,13 @@
+i had a huge problem trying to download the face_recognition==1.2.3
+but then  went on https://github.com/z-mahmud22/Dlib_Windows_Python3.x
+downloaded that extracted it 
+in 3.9 i have ts 
+ pip install dlib-19.22.99-cp39-cp39-win_amd64.whl
+  pip install cmake
+   pip install face_recognition==1.2.3 click pillow face-recognition-models
+   pip show face_recognition
+
+   if needed
+        pip install --upgrade face_recognition
+
+   done
